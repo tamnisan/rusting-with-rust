@@ -103,4 +103,4 @@ fn makes_copy(some_integer:i32){
 
 //-------------------------------------------------------------------------------------------
 
-//so we can also use function to give the ownership back using return type
+//so we can also use function to give the ownership back using return typep
