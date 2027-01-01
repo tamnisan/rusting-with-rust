@@ -56,4 +56,19 @@ fn main() {
 //          └── take_payment
 
 
+
+
+//so a child module can access all the properties of the parent module but the parent module cannot access the private components of the child module
+//we try to always use the absolute path of a function 
+
+
+//so we use super keyword with the path to go a level up in the module beacuse if we use crate instead of super it means go to the root file which may not always be true so its better to use super to avoid errors
+
+
+//so in case of structs when we make it public just making public dosent all it elements public we have to use the public key word with every keyword we want to make public
+
+//but with enums when we make a enum public we make all its component public
+ 
+
+
 }
